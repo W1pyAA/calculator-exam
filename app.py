@@ -16,7 +16,7 @@ def index():
     try:
         interest = calculate_credit_interest(amount, rate)
         return jsonify({
-            "student": "Adamchuk Yaroslav Anatoliiovych",
+            "student": "Adamchuk Yaroslav MIT-31",
             "amount": amount,
             "annual_rate": rate,
             "interest": interest
